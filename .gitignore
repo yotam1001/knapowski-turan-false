@@ -1,0 +1,4 @@
+race/bin/
+work/
+lean/.lake/
+__pycache__/
